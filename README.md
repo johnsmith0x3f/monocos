@@ -1,0 +1,3 @@
+# MonocOS
+
+Debloat ColorOS.
